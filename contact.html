@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Hong Kong Adventures - Contact</title>
+    <link rel="stylesheet" href="css/contactstyle.css">
+    <script src="js/script.js"></script>
+</head>
+<body>
+    <!-- Menu -->
+    <div class="menu">
+        <a href="index.html">Home</a>
+        <a href="places.html">Places to Visit</a>
+        <a href="more.html">More Places</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="transport.html">Transportation</a>
+        <a href="validate.html">Validate Form</a>
+    </div>
+
+    <!-- Contact Section -->
+    <h1>Contact Us</h1>
+    <p>Got questions about your Hong Kong trip? We’re here to help! Hong Kong Adventures is all about making your visit smooth, fun, and unforgettable. Whether you’re wondering which MTR line gets you to Disneyland fastest, how to find the tastiest dim sum, or what time the Star Ferry runs, just reach out! Our team loves sharing insider tips—like the best spot for skyline selfies or where to hike without crowds. We’ve explored every corner of this city, from the busy streets of Mong Kok to the quiet beaches of Sai Kung, and we’re excited to guide you. Use the form below, and we’ll get back to you quick—usually within a day!</p>
+    <p>Planning a trip can feel overwhelming, but don’t worry—we’ve got your back! Maybe you’re curious about the weather (hint: bring an umbrella for summer showers!), or you need help picking between Victoria Peak and Lantau Island for your big day out. No question’s too small! We’re not some faceless company—think of us as your Hong Kong travel buddies. Fill out your name, email, and message, and we’ll reply with personalized advice. Want to chat about the best night markets or how to use an Octopus Card? We’re on it! Plus, check our other pages for tons of info—Transportation, Places, and More Places are packed with ideas. Let’s make your Hong Kong adventure epic—contact us today!</p>
+
+    <form onsubmit="return validateForm()">
+        <label>Name:</label><br>
+        <input type="text" id="name" required><br><br>
+        <label>Email:</label><br>
+        <input type="email" id="email" required><br><br>
+        <label>Message:</label><br>
+        <textarea id="message" required></textarea><br><br>
+        <input type="submit" value="Send">
+    </form>
+
+    <!-- Footer -->
+    <div class="footer">
+        <p>Contact Number: +852 1234 5678 (Call us 9 AM - 6 PM, Monday to Friday!)</p>
+        <p>Email: <a href="mailto:hkadventures@gmail.com">hkadventures@gmail.com</a> (We reply within 24 hours!)</p>
+        <p>Address: 123 Happy Street, Kowloon, Hong Kong (Visit us for a free map!)</p>
+        <p>Follow us for daily Hong Kong tips and pics!</p>
+        <div class="social">
+            <a href="https://instagram.com"><img src="images/instagram.jpg" alt="Instagram" class="social-icon"></a>
+            <a href="https://whatsapp.com"><img src="images/whatsapp.jpg" alt="WhatsApp" class="social-icon"></a>
+            <a href="https://facebook.com"><img src="images/facebook.jpg" alt="Facebook" class="social-icon"></a>
+            <a href="https://snapchat.com"><img src="images/snapchat.jpg" alt="Snapchat" class="social-icon"></a>
+        </div>
+    </div>
+</body>
+</html>

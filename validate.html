@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Hong Kong Adventures - Validate Form</title>
+    <link rel="stylesheet" href="css/validate.css">
+    <script src="js/script.js"></script>
+</head>
+<body>
+    <!-- Menu -->
+    <div class="menu">
+        <a href="index.html">Home</a>
+        <a href="places.html">Places to Visit</a>
+        <a href="more.html">More Places</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="transport.html">Transportation</a>
+        <a href="validate.html">Validate Form</a>
+    </div>
+
+    <!-- Validation Form -->
+    <h1>Plan Your Hong Kong Trip</h1>
+    <p>Fill out this form to help us plan your perfect Hong Kong adventure!</p>
+    <form onsubmit="return validateTripForm()">
+        <!-- Text Box (Name) -->
+        <label>Full Name:</label><br>
+        <input type="text" id="fullName" required><br><br>
+
+        <!-- Email -->
+        <label>Email:</label><br>
+        <input type="email" id="email" required><br><br>
+
+        <!-- Number (Age) -->
+        <label>Age (18-100):</label><br>
+        <input type="number" id="age" min="18" max="100" required><br><br>
+
+        <!-- Pattern (Tour Code) -->
+        <label>Tour Code (e.g., HK123):</label><br>
+        <input type="text" id="tourCode" pattern="[A-Z]{2}[0-9]{3}" title="Format: 2 letters, 3 numbers (e.g., HK123)" required><br><br>
+
+        <!-- Radio Buttons -->
+        <label>Favorite Activity:</label><br>
+        <input type="radio" name="activity" value="sightseeing" required> Sightseeing
+        <input type="radio" name="activity" value="food"> Food Tour
+        <input type="radio" name="activity" value="themePark"> Theme Park<br><br>
+
+        <!-- Drop-down List -->
+        <label>Choose a District:</label><br>
+        <select id="district" required>
+            <option value="">Select a district</option>
+            <option value="central">Central</option>
+            <option value="kowloon">Kowloon</option>
+            <option value="lantau">Lantau</option>
+        </select><br><br>
+
+        <!-- Selection List (Multi-select) -->
+        <label>Preferred Visit Months:</label><br>
+        <select id="months" multiple size="3" required>
+            <option value="jan">January</option>
+            <option value="apr">April</option>
+            <option value="jul">July</option>
+            <option value="oct">October</option>
+        </select><br><br>
+
+        <!-- Textarea (Comments) -->
+        <label>Comments:</label><br>
+        <textarea id="comments" required></textarea><br><br>
+
+        <input type="submit" value="Submit Plan" class="submit-btn">
+    </form>
+</body>
+</html>
